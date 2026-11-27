@@ -1,4 +1,68 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>技术工具 on M1ka's Blog</title><link>https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/</link><description>Recent content in 技术工具 on M1ka's Blog</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><copyright>M1ka</copyright><lastBuildDate>Fri, 13 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>Hugo Stack主题装修记录（四）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</guid><description>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>技术工具 on M1ka's Blog</title><link>https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/</link><description>Recent content in 技术工具 on M1ka's Blog</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><copyright>M1ka</copyright><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>Win11 以回音壁做音响移除虚拟显示器及相关连接设置</title><link>https://Shik1R.github.io/p/windows-11-q990b-hdmi-audio/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/windows-11-q990b-hdmi-audio/</guid><description>&lt;p&gt;我想让同一台电脑接 LG 的 2K 480 Hz 显示器和一台 85 英寸电视，声音交给三星 Q990B。回音壁接上主板 HDMI 后，Windows 多了一块看不见的屏，玩游戏时主屏还遇到了锁帧和延迟异常。&lt;/p&gt;
+&lt;h2 id="接上回音壁后遇到的两个问题"&gt;&lt;span class="chapter-title"&gt;接上回音壁后遇到的两个问题&lt;/span&gt;&lt;/h2&gt;
+&lt;h3 id="分辨率设置冲突鼠标会跑进看不见的屏"&gt;分辨率设置冲突，鼠标会跑进看不见的屏&lt;/h3&gt;
+&lt;p&gt;Q990B 的 HDMI 输入可以接收画面和声音，Windows 把它也列进了显示布局。这块额外的屏参与显示设置，调整分辨率时会出现冲突。用扩展模式可以分别设分辨率，鼠标却能滑进回音壁对应的桌面区域。直接断开这条显示连接，HDMI 声音也可能一起消失。&lt;a class="link" href="https://image-us.samsung.com/SamsungUS/samsungbusiness/tv-ci-resources/HW-Q990B_Spec_Sheet.pdf" target="_blank" rel="noopener"
+&gt;三星 Q990B 规格表&lt;/a&gt; · &lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/blob/main/README.zh-CN.md" target="_blank" rel="noopener"
+&gt;WakeSoundbar 项目说明&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="lg-主屏玩游戏时锁帧延迟也异常"&gt;LG 主屏玩游戏时锁帧，延迟也异常&lt;/h3&gt;
+&lt;p&gt;回音壁接在主板 HDMI 上时，即使游戏开在直连 RTX 4080 的 LG 主屏上，也会遇到锁帧和延迟异常。我看了下后台，Ryzen 7 9800X3D 的核显和 RTX 4080 当时都在工作，怀疑问题和这套跨两块显卡的输出配置有关。&lt;/p&gt;
+&lt;h2 id="换到独显-hdmi-后的结果"&gt;&lt;span class="chapter-title"&gt;换到独显 HDMI 后的结果&lt;/span&gt;&lt;/h2&gt;
+&lt;p&gt;我把回音壁的线从主板换到 RTX 4080 的原生 HDMI 口，游戏的锁帧和延迟异常就消失了。这也占用了原本接电视的 HDMI 口，我这张卡当时没有另一个 HDMI 口给电视。回音壁对应的那块屏仍留在扩展桌面里。&lt;/p&gt;
+&lt;p&gt;我也试过从 RTX 4080 的 DP 口转 HDMI 接回音壁，让显卡的 HDMI 口继续接电视。这条转接链路的声音滞后很明显，游戏里每开一枪，大约过 1～3 秒才听见。把回音壁接回主板的原生 HDMI 后，这种声音滞后就消失了。&lt;/p&gt;
+&lt;h2 id="最后的接法和效果"&gt;&lt;span class="chapter-title"&gt;最后的接法和效果&lt;/span&gt;&lt;/h2&gt;
+&lt;p&gt;我最后用 Windows 的「从桌面删除显示器」功能，把接在主板 HDMI 上的 Q990B 移出普通桌面。&lt;strong&gt;LG 和电视继续直连独显，Q990B 保留 HDMI 音频，主屏游戏的锁帧和延迟异常也解决了。&lt;/strong&gt; 调整分辨率时，桌面布局只涉及实际使用的屏幕，鼠标也只在这些屏幕之间移动。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;PC 输出&lt;/th&gt;
+&lt;th&gt;接到哪里&lt;/th&gt;
+&lt;th&gt;用途&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;RTX 4080 的 DisplayPort&lt;/td&gt;
+&lt;td&gt;LG 2K 480 Hz 显示器&lt;/td&gt;
+&lt;td&gt;桌面和高刷游戏&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;RTX 4080 的 HDMI 2.1&lt;/td&gt;
+&lt;td&gt;85 英寸电视&lt;/td&gt;
+&lt;td&gt;大屏画面&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;主板的 HDMI&lt;/td&gt;
+&lt;td&gt;三星 HW-Q990B 的 HDMI IN&lt;/td&gt;
+&lt;td&gt;PC 音频&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="从专业版切到专业工作站版"&gt;&lt;span class="chapter-title"&gt;从专业版切到专业工作站版&lt;/span&gt;&lt;/h2&gt;
+&lt;p&gt;这台电脑原来装的是 &lt;strong&gt;Windows 11 24H2 专业版（Pro）&lt;/strong&gt;，在「高级显示」里找不到「从桌面删除显示器」。我通过更换产品密钥切到 &lt;strong&gt;Windows 11 专业工作站版（Pro for Workstations）&lt;/strong&gt;，再打开「高级显示」，这个开关就出现了。&lt;/p&gt;
+&lt;p&gt;微软支持通过产品密钥从专业版直接升级到专业工作站版。打开 &lt;strong&gt;设置 → 系统 → 激活 → 更改产品密钥&lt;/strong&gt;，输入专业工作站版的产品密钥，按提示完成切换。在「激活」页面确认版本已经切换，再回「高级显示」设置回音壁。&lt;a class="link" href="https://learn.microsoft.com/zh-cn/windows/deployment/upgrade/windows-edition-upgrades" target="_blank" rel="noopener"
+&gt;微软的 Windows 版本升级说明&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="在-windows-里移除回音壁对应的屏幕"&gt;&lt;span class="chapter-title"&gt;在 Windows 里移除回音壁对应的屏幕&lt;/span&gt;&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;给 Q990B 开机，把它切到主板 HDMI 线插入的输入。打开 &lt;strong&gt;设置 → 系统 → 声音&lt;/strong&gt;，选择回音壁对应的输出，先播一段声音，确认接线正常。&lt;/li&gt;
+&lt;li&gt;打开 &lt;strong&gt;设置 → 系统 → 显示 → 高级显示&lt;/strong&gt;，在下拉列表中选中回音壁对应的显示设备。我这台电脑的设备记录里有个 &lt;code&gt;EP-HDMI-RX&lt;/code&gt;，可以用这个名字辅助辨认。如果几个设备分不清，可以回到「显示」页面用「标识」认出 LG 和电视。&lt;a class="link" href="https://support.microsoft.com/en-us/windows/hardware/display-graphics/how-to-use-multiple-monitors-in-windows" target="_blank" rel="noopener"
+&gt;微软的多显示器设置说明&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;打开 &lt;strong&gt;从桌面删除显示器&lt;/strong&gt;。回到普通显示布局，确认 Q990B 对应的屏幕已经退出桌面。再到「声音」里选择回音壁，播放同一段声音，确认 HDMI 音频还能用。&lt;/li&gt;
+&lt;li&gt;在「高级显示」里确认 LG 的刷新率，再打开之前出问题的游戏，检查帧率和延迟是否恢复。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;驱动仍可识别回音壁对应的 HDMI 路径，所以它可能还会列在「高级显示」里。&lt;a class="link" href="https://learn.microsoft.com/en-us/windows-hardware/drivers/display/specialized-monitors" target="_blank" rel="noopener"
+&gt;微软的专用显示器说明&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="重启后找不到回音壁再用-wakesoundbar"&gt;&lt;span class="chapter-title"&gt;重启后找不到回音壁，再用 WakeSoundbar&lt;/span&gt;&lt;/h2&gt;
+&lt;p&gt;如果刚设置好时有声音，重启登录后回音壁却从音频列表里消失，就用 &lt;strong&gt;WakeSoundbar&lt;/strong&gt;。它会在登录时唤醒已移出桌面的 HDMI 路径，让 Windows 重新找到音频设备。若重启后声音照常，做到上一步就够了。&lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/blob/main/README.zh-CN.md" target="_blank" rel="noopener"
+&gt;WakeSoundbar 中文说明&lt;/a&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;从 GitHub 下载发布版 ZIP 并解压，让 Q990B 保持开机并接着 HDMI。&lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/releases/latest" target="_blank" rel="noopener"
+&gt;WakeSoundbar 发布页&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;在平时使用这台电脑的管理员账户下双击 &lt;code&gt;install.bat&lt;/code&gt;，同意权限提示。如果出现设备列表，选 Q990B 对应的设备，等窗口显示 &lt;code&gt;[SUCCESS]&lt;/code&gt;。&lt;/li&gt;
+&lt;li&gt;重启并登录，等计划任务运行，再通过 Windows 的声音设置确认回音壁已经出现在输出列表中。&lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/blob/main/README.zh-CN.md#%e5%ae%89%e8%a3%85" target="_blank" rel="noopener"
+&gt;WakeSoundbar 安装与排查说明&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;想恢复原来的扩展桌面，可以在「高级显示」里选中回音壁，关闭「从桌面删除显示器」。要移除 WakeSoundbar 的登录任务，用发布包里的 &lt;code&gt;uninstall.bat&lt;/code&gt;。&lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/blob/main/README.zh-CN.md#%e5%8d%b8%e8%bd%bd" target="_blank" rel="noopener"
+&gt;项目的卸载说明&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hugo Stack主题装修记录（四）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</guid><description>
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;上一篇给首页加了一条按年份排列的时间轴。这次升级到 Stack 4，又顺着「怎么找回一篇旧文」改了几处。记得大致月份，可以翻时间轴。只记得某一段写了什么，也可以从搜索结果直接跳过去。文章底下的评论和阅读量，这次也一起整理了。&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
