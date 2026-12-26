@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>技术工具 on M1ka's Blog</title><link>https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/</link><description>Recent content in 技术工具 on M1ka's Blog</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><copyright>M1ka</copyright><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>Win11 以回音壁做音响移除虚拟显示器及相关连接设置</title><link>https://Shik1R.github.io/p/windows-11-q990b-hdmi-audio/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/windows-11-q990b-hdmi-audio/</guid><description>&lt;p&gt;我想让同一台电脑接 LG 的 2K 480 Hz 显示器和一台 85 英寸电视，声音交给三星 Q990B。回音壁接上主板 HDMI 后，Windows 多了一块看不见的屏，玩游戏时主屏还遇到了锁帧和延迟异常。&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>技术工具 on M1ka's Blog</title><link>https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/</link><description>Recent content in 技术工具 on M1ka's Blog</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><copyright>M1ka</copyright><lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://Shik1R.github.io/tags/%E6%8A%80%E6%9C%AF%E5%B7%A5%E5%85%B7/index.xml" rel="self" type="application/rss+xml"/><item><title>Win11 以回音壁做音响移除虚拟显示器及相关连接设置</title><link>https://Shik1R.github.io/p/21/</link><pubDate>Sat, 28 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/windows-11-q990b-hdmi-audio/</guid><description>&lt;p&gt;我想让同一台电脑接 LG 的 2K 480 Hz 显示器和一台 85 英寸电视，声音交给三星 Q990B。回音壁接上主板 HDMI 后，Windows 多了一块看不见的屏，玩游戏时主屏还遇到了锁帧和延迟异常。&lt;/p&gt;
 &lt;h2 id="接上回音壁后遇到的两个问题"&gt;&lt;span class="chapter-title"&gt;接上回音壁后遇到的两个问题&lt;/span&gt;&lt;/h2&gt;
 &lt;h3 id="分辨率设置冲突鼠标会跑进看不见的屏"&gt;分辨率设置冲突，鼠标会跑进看不见的屏&lt;/h3&gt;
 &lt;p&gt;Q990B 的 HDMI 输入可以接收画面和声音，Windows 把它也列进了显示布局。这块额外的屏参与显示设置，调整分辨率时会出现冲突。用扩展模式可以分别设分辨率，鼠标却能滑进回音壁对应的桌面区域。直接断开这条显示连接，HDMI 声音也可能一起消失。&lt;a class="link" href="https://image-us.samsung.com/SamsungUS/samsungbusiness/tv-ci-resources/HW-Q990B_Spec_Sheet.pdf" target="_blank" rel="noopener"
@@ -62,7 +62,7 @@
 &gt;WakeSoundbar 安装与排查说明&lt;/a&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;想恢复原来的扩展桌面，可以在「高级显示」里选中回音壁，关闭「从桌面删除显示器」。要移除 WakeSoundbar 的登录任务，用发布包里的 &lt;code&gt;uninstall.bat&lt;/code&gt;。&lt;a class="link" href="https://github.com/QCSAMA/WakeSoundbar/blob/main/README.zh-CN.md#%e5%8d%b8%e8%bd%bd" target="_blank" rel="noopener"
-&gt;项目的卸载说明&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hugo Stack主题装修记录（四）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</guid><description>
+&gt;项目的卸载说明&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Hugo Stack主题装修记录（四）</title><link>https://Shik1R.github.io/p/20/</link><pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E5%9B%9B/</guid><description>
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;上一篇给首页加了一条按年份排列的时间轴。这次升级到 Stack 4，又顺着「怎么找回一篇旧文」改了几处。记得大致月份，可以翻时间轴。只记得某一段写了什么，也可以从搜索结果直接跳过去。文章底下的评论和阅读量，这次也一起整理了。&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -158,7 +158,7 @@
 &lt;li&gt;&lt;code&gt;layouts/_partials/head/head.html&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;layouts/_partials/footer/footer.html&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;content/post/bgm-2024年杂记.md&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（三）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%B8%89/</link><pubDate>Wed, 29 Jul 2026 22:29:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%B8%89/</guid><description>
+&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（三）</title><link>https://Shik1R.github.io/p/18/</link><pubDate>Wed, 29 Jul 2026 22:29:00 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%B8%89/</guid><description>
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;本次主要记录最近对 Hugo Stack 模板做的又一轮整理，主要集中在：首页时间轴、Archive 页面响应式、左右侧栏细节、文章阅读体验、搜索页空状态，以及模板配置和样式文件结构。&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -421,7 +421,7 @@
 &lt;li&gt;&lt;code&gt;assets/scss/custom/_search.scss&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;assets/scss/custom/_motion.scss&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;assets/scss/custom/_editorial-layout.scss&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（二）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%BA%8C/</link><pubDate>Thu, 26 Mar 2026 23:26:08 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%BA%8C/</guid><description>
+&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（二）</title><link>https://Shik1R.github.io/p/17/</link><pubDate>Thu, 26 Mar 2026 23:26:08 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95%E4%BA%8C/</guid><description>
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;本次主要记录这两天对 Hugo Stack 模板做的一轮整理，主要集中在：首页结构、Archive 页面重做、文章页统一、评论与访问统计，以及 footer 统计修正。&lt;/strong&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -645,7 +645,7 @@
 &lt;p&gt;对应修改：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;code&gt;layouts/partials/footer/footer.html&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（一）</title><link>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95/</link><pubDate>Mon, 24 Mar 2025 02:00:41 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95/</guid><description>
+&lt;/ul&gt;</description></item><item><title>Hugo Stack主题装修记录（一）</title><link>https://Shik1R.github.io/p/15/</link><pubDate>Mon, 24 Mar 2025 02:00:41 +0800</pubDate><guid>https://Shik1R.github.io/p/hugo-stack%E4%B8%BB%E9%A2%98%E8%A3%85%E4%BF%AE%E8%AE%B0%E5%BD%95/</guid><description>
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;本修改主要参考如下：
 &lt;a class="link" href="https://thirdshire.com/hugo-stack-renovation-part-three/" target="_blank" rel="noopener"
@@ -1370,13 +1370,13 @@ hugo 默认统计的是英文的字符，如果有中文需要在 config.toml �
 &lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; {{ end }}
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
-&lt;/div&gt;</description></item><item><title>苹果美区账号注册记录</title><link>https://Shik1R.github.io/p/%E8%8B%B9%E6%9E%9C%E7%BE%8E%E5%8C%BA%E8%B4%A6%E5%8F%B7%E6%B3%A8%E5%86%8C%E8%AE%B0%E5%BD%95/</link><pubDate>Sat, 27 Aug 2022 23:31:00 +0800</pubDate><guid>https://Shik1R.github.io/p/%E8%8B%B9%E6%9E%9C%E7%BE%8E%E5%8C%BA%E8%B4%A6%E5%8F%B7%E6%B3%A8%E5%86%8C%E8%AE%B0%E5%BD%95/</guid><description>&lt;h2 id="账号申请"&gt;&lt;span class="chapter-title"&gt;账号申请&lt;/span&gt;&lt;/h2&gt;
+&lt;/div&gt;</description></item><item><title>苹果美区账号注册记录</title><link>https://Shik1R.github.io/p/11/</link><pubDate>Sat, 27 Aug 2022 23:31:00 +0800</pubDate><guid>https://Shik1R.github.io/p/%E8%8B%B9%E6%9E%9C%E7%BE%8E%E5%8C%BA%E8%B4%A6%E5%8F%B7%E6%B3%A8%E5%86%8C%E8%AE%B0%E5%BD%95/</guid><description>&lt;h2 id="账号申请"&gt;&lt;span class="chapter-title"&gt;账号申请&lt;/span&gt;&lt;/h2&gt;
 &lt;p&gt;按流程直接申请即可。&lt;/p&gt;
 &lt;h2 id="apple-store申请"&gt;&lt;span class="chapter-title"&gt;Apple Store申请&lt;/span&gt;&lt;/h2&gt;
 &lt;p&gt;仅注册了账号还无法使用Apple Store，主要难点在于没有美区的信用卡，需要先完成申请，再通过GiftCard去完成充值。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;解决方案&lt;/strong&gt;：&lt;code&gt;一定要挂美区梯子再申请Apple Store&lt;/code&gt;，在申请Apple Store时才可以直接跳过信用卡阶段，否则会一定要求通过PayPal或者信用卡注册。&lt;/p&gt;
 &lt;h2 id="apple-giftcard"&gt;&lt;span class="chapter-title"&gt;Apple Giftcard&lt;/span&gt;&lt;/h2&gt;
-&lt;p&gt;最开始我也是在TB上买，后来发现挂梯子是可以直接购买美区Apple Gift Card的，此处购买使用&lt;code&gt;非美区 Visa/MasterCard ​&lt;/code&gt;就可以，地址信息网上查询一个即可。&lt;/p&gt;</description></item><item><title>Typecho方案&amp;坑</title><link>https://Shik1R.github.io/p/typecho%E6%96%B9%E6%A1%88-%E5%9D%91/</link><pubDate>Wed, 30 Jun 2021 03:58:00 +0800</pubDate><guid>https://Shik1R.github.io/p/typecho%E6%96%B9%E6%A1%88-%E5%9D%91/</guid><description>&lt;h2 id="安装"&gt;&lt;span class="chapter-title"&gt;安装&lt;/span&gt;&lt;/h2&gt;
+&lt;p&gt;最开始我也是在TB上买，后来发现挂梯子是可以直接购买美区Apple Gift Card的，此处购买使用&lt;code&gt;非美区 Visa/MasterCard ​&lt;/code&gt;就可以，地址信息网上查询一个即可。&lt;/p&gt;</description></item><item><title>Typecho方案&amp;坑</title><link>https://Shik1R.github.io/p/9/</link><pubDate>Wed, 30 Jun 2021 03:58:00 +0800</pubDate><guid>https://Shik1R.github.io/p/typecho%E6%96%B9%E6%A1%88-%E5%9D%91/</guid><description>&lt;h2 id="安装"&gt;&lt;span class="chapter-title"&gt;安装&lt;/span&gt;&lt;/h2&gt;
 &lt;h2 id="模板插件"&gt;&lt;span class="chapter-title"&gt;模板&amp;amp;插件&lt;/span&gt;&lt;/h2&gt;
 &lt;h3 id="typecho-的-echo-模板文件名"&gt;Typecho 的 Echo 模板文件名&lt;/h3&gt;
 &lt;p&gt;从 GitHub 下载后，需要将文件名称从“&lt;code&gt;echo-master&lt;/code&gt;”修改为“&lt;code&gt;echo&lt;/code&gt;”才能正确配置。&lt;/p&gt;
@@ -1407,7 +1407,7 @@ hugo 默认统计的是英文的字符，如果有中文需要在 config.toml �
 &lt;ul&gt;
 &lt;li&gt;请在服务器上安装以下PHP扩展中的至少一个: &lt;code&gt;mysqli&lt;/code&gt;, &lt;code&gt;sqlite3&lt;/code&gt;,&lt;code&gt;​ pgsql&lt;/code&gt;, &lt;code&gt;pdo_mysql&lt;/code&gt;, &lt;code&gt;pdo_sqlite,&lt;/code&gt; &lt;code&gt;pdo_pgsql&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;Typecho nginx会出现404问题，需要配置修改，建议直接用&lt;code&gt;apache 2.4&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Hexo 搭建记录</title><link>https://Shik1R.github.io/p/hexo-%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95/</link><pubDate>Sun, 23 Sep 2018 18:43:26 +0800</pubDate><guid>https://Shik1R.github.io/p/hexo-%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95/</guid><description>&lt;h2 id="github-repository"&gt;&lt;span class="chapter-title"&gt;GitHub Repository&lt;/span&gt;&lt;/h2&gt;
+&lt;/ul&gt;</description></item><item><title>Hexo 搭建记录</title><link>https://Shik1R.github.io/p/4/</link><pubDate>Sun, 23 Sep 2018 18:43:26 +0800</pubDate><guid>https://Shik1R.github.io/p/hexo-%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95/</guid><description>&lt;h2 id="github-repository"&gt;&lt;span class="chapter-title"&gt;GitHub Repository&lt;/span&gt;&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;创建名为name.github.io的repository&lt;/li&gt;
 &lt;li&gt;启用GitHub Pages，会显示相应网页地址。&lt;/li&gt;
@@ -1601,7 +1601,7 @@ hugo 默认统计的是英文的字符，如果有中文需要在 config.toml �
 &lt;ul&gt;
 &lt;li&gt;具体样式设置在&lt;code&gt;\themes\next\layout\_macro\post-swig&lt;/code&gt;。&lt;/li&gt;
 &lt;li&gt;在&lt;code&gt;\next\_config.yml&lt;/code&gt;中开启同时包括其他各项设定。&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>VMware ubuntu虚拟机添加容量</title><link>https://Shik1R.github.io/p/vmware-ubuntu%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%B7%BB%E5%8A%A0%E5%AE%B9%E9%87%8F/</link><pubDate>Wed, 25 Apr 2018 15:24:36 +0800</pubDate><guid>https://Shik1R.github.io/p/vmware-ubuntu%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%B7%BB%E5%8A%A0%E5%AE%B9%E9%87%8F/</guid><description>&lt;ol&gt;
+&lt;/ul&gt;</description></item><item><title>VMware ubuntu虚拟机添加容量</title><link>https://Shik1R.github.io/p/3/</link><pubDate>Wed, 25 Apr 2018 15:24:36 +0800</pubDate><guid>https://Shik1R.github.io/p/vmware-ubuntu%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%B7%BB%E5%8A%A0%E5%AE%B9%E9%87%8F/</guid><description>&lt;ol&gt;
 &lt;li&gt;命令行 &lt;code&gt;vmware-vdiskmanager -x 80Gb &amp;quot;D:\VMware\...\..vmdk(disk address)&amp;quot;&lt;/code&gt; 添加大小或者通过UI界面直接添加&lt;/li&gt;
 &lt;li&gt;reboot vmware，进入Ubuntu系统后，&lt;code&gt;df -ah&lt;/code&gt;发现硬盘大小并未改变，要进行分区和指定文件系统，ubuntu 才能识别。&lt;/li&gt;
 &lt;li&gt;&lt;code&gt;fdisk -l&lt;/code&gt; 显示当前磁盘分区表&lt;/li&gt;
@@ -1621,7 +1621,7 @@ hugo 默认统计的是英文的字符，如果有中文需要在 config.toml �
 &lt;li&gt;添加开机自行 &lt;code&gt;sudo gedit /etc/fstab&lt;/code&gt;
 最后一行添加&lt;code&gt;/dev/sda3 /mnt/sda3 ext4 defaults, 0 1&lt;/code&gt;&lt;/li&gt;
 &lt;li&gt;使用&lt;code&gt;df -ah&lt;/code&gt;查看分区结果&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Apache服务器本地浏览配置</title><link>https://Shik1R.github.io/p/apache%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9C%AC%E5%9C%B0%E6%B5%8F%E8%A7%88%E9%85%8D%E7%BD%AE/</link><pubDate>Tue, 10 Apr 2018 20:14:08 +0800</pubDate><guid>https://Shik1R.github.io/p/apache%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9C%AC%E5%9C%B0%E6%B5%8F%E8%A7%88%E9%85%8D%E7%BD%AE/</guid><description>&lt;p&gt;很久以前也遇到过这个问题,弄了好久才弄出来,这次又弄了很久,问题其实很简单,记录一下备忘。&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Apache服务器本地浏览配置</title><link>https://Shik1R.github.io/p/2/</link><pubDate>Tue, 10 Apr 2018 20:14:08 +0800</pubDate><guid>https://Shik1R.github.io/p/apache%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%9C%AC%E5%9C%B0%E6%B5%8F%E8%A7%88%E9%85%8D%E7%BD%AE/</guid><description>&lt;p&gt;很久以前也遇到过这个问题,弄了好久才弄出来,这次又弄了很久,问题其实很简单,记录一下备忘。&lt;/p&gt;
 &lt;h2 id="注意以下问题即可"&gt;&lt;span class="chapter-title"&gt;注意以下问题即可&lt;/span&gt;&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;windows下防火墙的80端口是否打开&lt;/li&gt;
@@ -1652,7 +1652,7 @@ hugo 默认统计的是英文的字符，如果有中文需要在 config.toml �
 &lt;/div&gt;
 &lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;修改&lt;code&gt;httpd.conf&lt;/code&gt;和&lt;code&gt;httpd-vhosts.conf&lt;/code&gt;两个文件&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>关于双拼</title><link>https://Shik1R.github.io/p/%E5%85%B3%E4%BA%8E%E5%8F%8C%E6%8B%BC/</link><pubDate>Wed, 19 Jul 2017 07:35:00 +0800</pubDate><guid>https://Shik1R.github.io/p/%E5%85%B3%E4%BA%8E%E5%8F%8C%E6%8B%BC/</guid><description>&lt;p&gt;有段时间一直在想着双拼、全拼、五笔的一些问题，此文为看到《数学之美》第21章“拼音输入法的数学原理”后有感所写。&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>关于双拼</title><link>https://Shik1R.github.io/p/1/</link><pubDate>Wed, 19 Jul 2017 07:35:00 +0800</pubDate><guid>https://Shik1R.github.io/p/%E5%85%B3%E4%BA%8E%E5%8F%8C%E6%8B%BC/</guid><description>&lt;p&gt;有段时间一直在想着双拼、全拼、五笔的一些问题，此文为看到《数学之美》第21章“拼音输入法的数学原理”后有感所写。&lt;/p&gt;
 &lt;p&gt;以前是不知道双拼这个东西的，偶然从知乎了解之后，觉得可以尝试一下，便选取了好评很多的小鹤双拼，直到今天也两年了。如果有兴趣，希望各位也能了解一下双拼输入，我认为是最少的成本花费下最高效的输入方式。&lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;输入速率是一个击键次数与重码率的问题，从《数学之美》中了解到其本质上是一个信息论的问题，击键次数是可以通过香农的第一理论计算出来的。而重码率的问题是可以通过数学模型来解决的。文中提到拼音输入法早期甚至是双拼早于全拼的，中间流行了五笔，最后还是回到了全拼，并提到了双拼关于重码率，击键时间，容错率的问题。&lt;/p&gt;
